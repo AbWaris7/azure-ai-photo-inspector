@@ -1,5 +1,5 @@
 
-const API_URL = "YOUR_AZURE_FUNCTION_URL";
+const API_URL = "https://aphoto-inspector-api-hfdtgxeadsgaggau.ukwest-01.azurewebsites.net/api/AnalyzeImage";
 
 let base64Image = "";
 
