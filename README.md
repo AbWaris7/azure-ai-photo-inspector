@@ -30,6 +30,7 @@ Users can upload an image through a web interface. The frontend sends the image 
 ---
 
 ## Architecture
+![Uploading Azure AI Photo Inspector Flow.png…]()
 
 
 ### Azure Services
