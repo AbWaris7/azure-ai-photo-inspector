@@ -77,19 +77,9 @@ azure-ai-photo-inspector/
 │   ├── styles.css
 │   └── app.js
 │
-├── api/
-│   ├── host.json
-│   ├── package.json
-│   └── analyzeImage/
-│       ├── function.json
-│       └── index.js
 │
 ├── architecture/
 │   └── architecture.png
-│
-├── docs/
-│   ├── deployment.md
-│   └── configuration.md
 │
 ├── .gitignore
 └── README.md
